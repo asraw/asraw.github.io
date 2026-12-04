@@ -6,7 +6,7 @@ subtitle: Postdoctoral Fellow | School of Computer Science, Carleton University
 
 profile:
   align: right
-  image: asra_profile.jpg
+  image: asra_profile.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>School of Computer Science</p>
