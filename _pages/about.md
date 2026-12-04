@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Postdoctoral Fellow | School of Computer Science, Carleton University
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>School of Computer Science</p>
+    <p>Carleton University</p>
+    <p>Ottawa, Canada</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +27,16 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Postdoctoral Research Fellow in the School of Computer Science at Carleton University, Canada, where I work with [Prof. Sonia Chiasson](https://carleton.ca/sonia/) in the [CHORUS Lab](https://chorus.scs.carleton.ca/). My research lies at the intersection of Human–Computer Interaction, usable privacy and security, AI, and critical computing, with a particular focus on how digital systems are experienced by vulnerable and marginalized communities, including immigrants and refugees.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My current work examines how people navigate digital risks, online harms, and privacy challenges in increasingly AI-mediated environments. I am especially interested in how security and safety technologies can be designed to better reflect the lived realities of communities who encounter structural barriers to access, trust, and participation in digital systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Using qualitative and participatory research methods, I investigate how individuals interpret, negotiate, and adapt technological systems within contexts shaped by migration, inequality, and uncertainty.
+
+My earlier research examined how people engage with information and communication technologies (ICTs) in regions experiencing protracted socio-political disruption, with a focus on Kashmir, India. This work explored how long-term instability shapes access to education, employment, and mental health support, and how communities develop everyday infrastructural repair practices and resilience strategies to sustain continuity under constraint.
+
+Building on this foundation, my current research extends toward designing inclusive, privacy-aware, and socially responsive AI systems for communities often overlooked in mainstream technology development.
+
+I completed my PhD in Computer Science and Engineering at [IIIT-Delhi](https://www.iiitd.ac.in/) as part of the Mélange Lab, advised by Prof. Pushpendra Singh, and received my Bachelor's degree in Computer Science and Engineering from IUST Awantipora, Jammu and Kashmir.
+
+I am always happy to connect with people working at the intersections of privacy, security, AI, and inclusive technology design. Feel free to reach out if you would like to discuss research or collaboration opportunities.
