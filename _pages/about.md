@@ -6,7 +6,7 @@ subtitle: Postdoctoral Fellow | School of Computer Science, Carleton University
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: asra_profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>School of Computer Science</p>
@@ -40,3 +40,9 @@ Building on this foundation, my current research extends toward designing inclus
 I completed my PhD in Computer Science and Engineering at [IIIT-Delhi](https://www.iiitd.ac.in/) as part of the Mélange Lab, advised by Prof. Pushpendra Singh, and received my Bachelor's degree in Computer Science and Engineering from IUST Awantipora, Jammu and Kashmir.
 
 I am always happy to connect with people working at the intersections of privacy, security, AI, and inclusive technology design. Feel free to reach out if you would like to discuss research or collaboration opportunities.
+
+<style>
+.profile img {
+  border-radius: 16px !important;
+}
+</style>
